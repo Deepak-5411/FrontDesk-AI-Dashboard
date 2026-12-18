@@ -6,7 +6,7 @@ RingCentral statistics, appointment scheduling and historical trends.
 
 ## Dashboard Preview
 
-![FrontDesk AI Dashboard](dashboard-preview.png)
+![FrontDesk AI Dashboard](./Dashboard-%20preview.png)
 
 ## Key Features
 
